@@ -9,6 +9,7 @@ import { TeacherLoginPage } from './pages/TeacherLoginPage';
 import { TeacherDashboardPage } from './pages/TeacherDashboardPage';
 import { TeacherControlPage } from './pages/TeacherControlPage';
 import { QuestionsAdminPage } from './pages/QuestionsAdminPage';
+import { AdminUsersPage } from './pages/AdminUsersPage';
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="/admin/panel" element={<TeacherDashboardPage />} />
           <Route path="/admin/partida/:gameId" element={<TeacherControlPage />} />
           <Route path="/admin/preguntas" element={<QuestionsAdminPage />} />
+          <Route path="/admin/usuarios" element={<AdminUsersPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>

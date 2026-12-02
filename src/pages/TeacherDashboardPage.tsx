@@ -173,6 +173,7 @@ export function TeacherDashboardPage() {
           </div>
         )}
         <div className="mt"><Link className="btn ghost small" to="/admin/preguntas">Administrar banco de preguntas</Link></div>
+        <div className="mt"><Link className="btn secondary small" to="/admin/usuarios">Administrar usuarios</Link></div>
       </section>
     </div>
   );

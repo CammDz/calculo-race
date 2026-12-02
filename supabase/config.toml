@@ -17,3 +17,7 @@ port = 54323
 [functions.submit-answer]
 enabled = true
 verify_jwt = false
+
+[functions.manage-admins]
+enabled = true
+verify_jwt = true

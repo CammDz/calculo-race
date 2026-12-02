@@ -37,7 +37,7 @@ export function TeacherLoginPage() {
         {error && <div className="error" role="alert">{error}</div>}
         <button className="btn mt" disabled={busy} type="submit"><LogIn size={18} /> {busy ? 'Verificando…' : 'Iniciar sesión'}</button>
       </form>
-      <p className="hint">¿Primera vez? Crea el usuario en Supabase → Authentication → Users (ver README). <Link to="/">Volver</Link></p>
+      <p className="hint">Solicita tu cuenta a un administrador del juego. <Link to="/">Volver</Link></p>
     </section>
   );
 }
