@@ -57,8 +57,8 @@ export function AdminUsersPage() {
         <h3>Agregar administrador</h3>
         <div className="field"><label htmlFor="admin-email">Correo electrónico</label>
           <input id="admin-email" className="input" type="email" required maxLength={254} autoComplete="off" disabled={busy} value={email} onChange={(e) => setEmail(e.target.value)} /></div>
-        <div className="field"><label htmlFor="admin-password">Contraseña inicial (mínimo 12 caracteres)</label>
-          <input id="admin-password" className="input" type="password" required minLength={12} maxLength={128} autoComplete="new-password" disabled={busy} value={password} onChange={(e) => setPassword(e.target.value)} /></div>
+        <div className="field"><label htmlFor="admin-password">Contraseña inicial (mínimo 8 caracteres)</label>
+          <input id="admin-password" className="input" type="password" required minLength={8} maxLength={128} autoComplete="new-password" disabled={busy} value={password} onChange={(e) => setPassword(e.target.value)} /></div>
         <button type="submit" className="btn" disabled={busy}>{busy ? 'Procesando…' : 'Crear administrador'}</button>
       </form>
     </section>

@@ -35,9 +35,9 @@ describe('gestión de administradores', () => {
     const user = userEvent.setup(); open();
     await screen.findByText('owner@example.com (tú)');
     await user.type(screen.getByLabelText('Correo electrónico'), 'new@example.com');
-    await user.type(screen.getByLabelText(/Contraseña inicial/), 'secure-password-123');
+    await user.type(screen.getByLabelText(/Contraseña inicial/), 'Clave123');
     await user.click(screen.getByRole('button', { name: 'Crear administrador' }));
-    await waitFor(() => expect(mockManage).toHaveBeenLastCalledWith({ action: 'create', email: 'new@example.com', password: 'secure-password-123' }));
+    await waitFor(() => expect(mockManage).toHaveBeenLastCalledWith({ action: 'create', email: 'new@example.com', password: 'Clave123' }));
     expect(screen.getByLabelText(/Contraseña inicial/)).toHaveValue('');
   });
   it('muestra el error del servidor sin anunciar éxito', async () => {

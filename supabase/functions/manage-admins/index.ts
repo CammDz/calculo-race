@@ -30,8 +30,8 @@ Deno.serve(async (req: Request) => {
     if (body.action === 'create') {
       const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
       const password = typeof body.password === 'string' ? body.password : '';
-      if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 12 || password.length > 128) {
-        return json({ error: 'Escribe un correo válido y una contraseña de 12 a 128 caracteres.' }, 400);
+      if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 8 || password.length > 128) {
+        return json({ error: 'Escribe un correo válido y una contraseña de 8 a 128 caracteres.' }, 400);
       }
       const { data: created, error } = await sb.auth.admin.createUser({ email, password, email_confirm: true });
       if (error || !created.user) return json({ error: 'No se pudo crear la cuenta. Revisa si el correo ya existe y los requisitos de contraseña.' }, 400);
